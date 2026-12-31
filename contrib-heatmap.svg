@@ -102,12 +102,12 @@
   <g id="metrics">
     <!-- Total Contributions -->
     <text x="32" y="52" class="stat-label">Contributions</text>
-    <text x="32" y="68" class="stat-val">394</text>
+    <text x="32" y="68" class="stat-val">430</text>
     <text x="77" y="68" class="term-title" font-size="10px">in the last year</text>
 
     <!-- Current Streak -->
     <text x="262" y="52" class="stat-label">Current Streak</text>
-    <text x="262" y="68" class="stat-val-muted">1 <tspan font-size="10px" font-weight="normal" fill="#8b949e">days</tspan></text>
+    <text x="262" y="68" class="stat-val-muted">3 <tspan font-size="10px" font-weight="normal" fill="#8b949e">days</tspan></text>
 
     <!-- Longest Streak -->
     <text x="412" y="52" class="stat-label">Longest Streak</text>
@@ -1246,8 +1246,11 @@
     <rect class="cell" x="786.0" y="117.0" width="11" height="11" rx="2.5" ry="2.5" fill="#39d353" stroke="#39d353" stroke-width="0.5" style="animation-delay: 1.08s;">
       <title>24 contributions on 2026-12-29</title>
     </rect>
-    <rect class="cell" x="786.0" y="131.5" width="11" height="11" rx="2.5" ry="2.5" fill="#161b22" stroke="#21262d" stroke-width="0.5" style="animation-delay: 1.1s;">
-      <title>0 contributions on 2026-12-30</title>
+    <rect class="cell" x="786.0" y="131.5" width="11" height="11" rx="2.5" ry="2.5" fill="#39d353" stroke="#39d353" stroke-width="0.5" style="animation-delay: 1.1s;">
+      <title>19 contributions on 2026-12-30</title>
+    </rect>
+    <rect class="cell" x="786.0" y="146.0" width="11" height="11" rx="2.5" ry="2.5" fill="#26a641" stroke="#26a641" stroke-width="0.5" style="animation-delay: 1.12s;">
+      <title>17 contributions on 2026-12-31</title>
     </rect>
   </g>
 
